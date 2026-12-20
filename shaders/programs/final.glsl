@@ -36,6 +36,13 @@ const int colortex6Format = RGBA16; //opaque normals and hit mask
 const int colortex7Format = RGBA16; //fresnel data
 */
 
+#ifdef HDR_ENABLED
+/*
+const int colortex1Format = RGB16F;
+const int colortex2Format = RGBA16F;
+*/
+#endif
+
 // Includes //
 #if MC_VERSION >= 11200
 #include "/lib/post/sharpenFilter.glsl"
